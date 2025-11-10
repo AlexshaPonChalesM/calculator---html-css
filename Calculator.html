@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="calc - icon.png" type="image/png">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <title>Calculator</title>
+        <style>
+            body{
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                background-color: black;
+                color: rgb(254, 254, 254);
+                margin: 0;
+                font-weight:300;
+                font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+            }
+            .header{
+                width: 100%;
+                margin:0;
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                gap: 70px;
+            }
+            .top{
+                display: flex;
+                align-items: center;
+            }
+            .container{
+                display: flex;
+                flex-direction: column;
+                width: 300px;
+                border: 1px solid black;
+                margin-top: 30px;
+            }
+            .numbers{
+                text-align: right;
+                font-size: 60px;
+                letter-spacing: 1px;
+                border-bottom: 1px solid black;
+            }
+            .content{
+                display: flex;
+                flex-wrap: wrap;
+                margin-top: 10px;
+            }
+            .content-num1,.content-num,.content-sym
+            {
+                flex :25%;
+                padding: 20px;
+                text-align: center;
+                box-sizing: border-box;
+                border: 1px solid black;
+                cursor: pointer;
+                height: 80px;
+            }
+            .content-num1{
+                background-color:rgb(187, 193, 199);
+                color: black;
+            }
+            .content-num{
+                background-color:lightgray;
+                color: black;
+            }
+            .content-sym{
+                background-color: rgb(249, 121, 51);
+                color: white;
+            }
+            .zero{
+                flex:50%;
+            }
+            .content-num:hover,.content-sym:hover,.content-num1:hover{
+                opacity: 0.7;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <div class="top">
+                <p>Carrier</p>
+                <i class="fa fa-wifi"></i>
+            </div>
+            <div class="top">
+                <time>8:42 AM</time>
+            </div>
+            <div class="top">
+                <i class="fa fa-battery-full"></i>
+            </div>
+        </div>
+        <div class="container">
+            <div class="numbers">123456789</div>
+            <div class="content">
+            <div class="content-num1">C</div>
+            <div class="content-num1">+/-</div>
+            <div class="content-num1">%</div>
+            <div class="content-sym">/</div>
+            <div class="content-num">7</div>
+            <div class="content-num">8</div>
+            <div class="content-num">9</div>
+            <div class="content-sym">X</div>
+            <div class="content-num">4</div>
+            <div class="content-num">5</div>
+            <div class="content-num">6</div>
+            <div class="content-sym">-</div>
+            <div class="content-num">1</div>
+            <div class="content-num">2</div>
+            <div class="content-num">3</div>
+            <div class="content-sym">+</div>
+            <div class="content-num zero">0</div>
+            <div class="content-num">.</div>
+            <div class="content-sym">=</div>
+            </div>
+        </div>
+    </body>
+</html>
